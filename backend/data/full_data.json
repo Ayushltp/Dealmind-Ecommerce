@@ -1,0 +1,2411 @@
+{
+  "categories": [
+    {
+      "categoryName": "Electronics",
+      "categoryId": "electronics",
+      "bannerImage": "https://images.unsplash.com/photo-1498049381960-a0d918c757f4?w=1200&q=80",
+      "description": "Cutting-edge gadgets and devices for your digital life."
+    },
+    {
+      "categoryName": "Fashion",
+      "categoryId": "fashion",
+      "bannerImage": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&q=80",
+      "description": "Trendy apparel and accessories to express your unique style."
+    },
+    {
+      "categoryName": "Home & Living",
+      "categoryId": "home-living",
+      "bannerImage": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=1200&q=80",
+      "description": "Elegant furniture and decor to transform your living space."
+    }
+  ],
+  "products": [
+    {
+      "name": "SonicWave Classic Smartwatches 407",
+      "category": "electronics",
+      "description": "Experience the best with SonicWave Classic Smartwatches 407. Designed for performance and style, this smartwatches features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SonicWave",
+      "price": 24550,
+      "discountPrice": 24550,
+      "images": [
+        "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800&q=80",
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff70?w=800&q=80",
+        "https://images.unsplash.com/photo-1572569028738-411a1971d6c9?w=800&q=80"
+      ],
+      "ratings": 4.9,
+      "stock": 71,
+      "tags": [
+        "Smartwatches",
+        "SonicWave",
+        "Classic",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red",
+        "White",
+        "Blue",
+        "Grey"
+      ],
+      "strikePrice": 34578,
+      "discount": 29,
+      "minPrice": 19640,
+      "features": [
+        "High quality Smartwatches",
+        "Premium SonicWave design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 496,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-5177"
+      }
+    },
+    {
+      "name": "GigaTech Ultra Smartphones 918",
+      "category": "electronics",
+      "description": "Experience the best with GigaTech Ultra Smartphones 918. Designed for performance and style, this smartphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "GigaTech",
+      "price": 22907,
+      "discountPrice": 22907,
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+        "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=800&q=80",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+      ],
+      "ratings": 4.3,
+      "stock": 40,
+      "tags": [
+        "Smartphones",
+        "GigaTech",
+        "Ultra",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red",
+        "Grey"
+      ],
+      "strikePrice": 36361,
+      "discount": 37,
+      "minPrice": 18325,
+      "features": [
+        "High quality Smartphones",
+        "Premium GigaTech design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 47,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-8196"
+      }
+    },
+    {
+      "name": "GigaTech Premium Smartphones 875",
+      "category": "electronics",
+      "description": "Experience the best with GigaTech Premium Smartphones 875. Designed for performance and style, this smartphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "GigaTech",
+      "price": 29437,
+      "discountPrice": 29437,
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80"
+      ],
+      "ratings": 5,
+      "stock": 12,
+      "tags": [
+        "Smartphones",
+        "GigaTech",
+        "Premium",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue",
+        "Green",
+        "Red",
+        "Grey"
+      ],
+      "strikePrice": 48259,
+      "discount": 39,
+      "minPrice": 23549,
+      "features": [
+        "High quality Smartphones",
+        "Premium GigaTech design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 271,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2091"
+      }
+    },
+    {
+      "name": "PixelPro Classic Cameras 363",
+      "category": "electronics",
+      "description": "Experience the best with PixelPro Classic Cameras 363. Designed for performance and style, this cameras features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "PixelPro",
+      "price": 34148,
+      "discountPrice": 34148,
+      "images": [
+        "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800&q=80",
+        "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&q=80",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+      ],
+      "ratings": 3.7,
+      "stock": 89,
+      "tags": [
+        "Cameras",
+        "PixelPro",
+        "Classic",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red",
+        "Black",
+        "Grey"
+      ],
+      "strikePrice": 42159,
+      "discount": 19,
+      "minPrice": 27318,
+      "features": [
+        "High quality Cameras",
+        "Premium PixelPro design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 79,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-5993"
+      }
+    },
+    {
+      "name": "TechBolt Elite Cameras 674",
+      "category": "electronics",
+      "description": "Experience the best with TechBolt Elite Cameras 674. Designed for performance and style, this cameras features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "TechBolt",
+      "price": 20399,
+      "discountPrice": 20399,
+      "images": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=80",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80",
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff70?w=800&q=80"
+      ],
+      "ratings": 4,
+      "stock": 75,
+      "tags": [
+        "Cameras",
+        "TechBolt",
+        "Elite",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "White",
+        "Green"
+      ],
+      "strikePrice": 22921,
+      "discount": 11,
+      "minPrice": 16319,
+      "features": [
+        "High quality Cameras",
+        "Premium TechBolt design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 352,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-4828"
+      }
+    },
+    {
+      "name": "PixelPro Cozy Cameras 629",
+      "category": "electronics",
+      "description": "Experience the best with PixelPro Cozy Cameras 629. Designed for performance and style, this cameras features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "PixelPro",
+      "price": 40027,
+      "discountPrice": 40027,
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+        "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=800&q=80"
+      ],
+      "ratings": 4.1,
+      "stock": 42,
+      "tags": [
+        "Cameras",
+        "PixelPro",
+        "Cozy",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue",
+        "Grey",
+        "Black",
+        "Red"
+      ],
+      "strikePrice": 43986,
+      "discount": 9,
+      "minPrice": 32021,
+      "features": [
+        "High quality Cameras",
+        "Premium PixelPro design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 63,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-3329"
+      }
+    },
+    {
+      "name": "SonicWave Lightweight Headphones 322",
+      "category": "electronics",
+      "description": "Experience the best with SonicWave Lightweight Headphones 322. Designed for performance and style, this headphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SonicWave",
+      "price": 2913,
+      "discountPrice": 2913,
+      "images": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=80",
+        "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=800&q=80",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80"
+      ],
+      "ratings": 4.7,
+      "stock": 82,
+      "tags": [
+        "Headphones",
+        "SonicWave",
+        "Lightweight",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red"
+      ],
+      "strikePrice": 4777,
+      "discount": 39,
+      "minPrice": 2330,
+      "features": [
+        "High quality Headphones",
+        "Premium SonicWave design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 203,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2962"
+      }
+    },
+    {
+      "name": "CyberCore Ultra Laptops 103",
+      "category": "electronics",
+      "description": "Experience the best with CyberCore Ultra Laptops 103. Designed for performance and style, this laptops features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "CyberCore",
+      "price": 29972,
+      "discountPrice": 29972,
+      "images": [
+        "https://images.unsplash.com/photo-1531297461136-82af022f0b79?w=800&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+        "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&q=80"
+      ],
+      "ratings": 4.6,
+      "stock": 63,
+      "tags": [
+        "Laptops",
+        "CyberCore",
+        "Ultra",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "White",
+        "Blue"
+      ],
+      "strikePrice": 41058,
+      "discount": 27,
+      "minPrice": 23977,
+      "features": [
+        "High quality Laptops",
+        "Premium CyberCore design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 378,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-7743"
+      }
+    },
+    {
+      "name": "SonicWave Pro Headphones 369",
+      "category": "electronics",
+      "description": "Experience the best with SonicWave Pro Headphones 369. Designed for performance and style, this headphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SonicWave",
+      "price": 1020,
+      "discountPrice": 1020,
+      "images": [
+        "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=800&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+        "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800&q=80"
+      ],
+      "ratings": 3.3,
+      "stock": 55,
+      "tags": [
+        "Headphones",
+        "SonicWave",
+        "Pro",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black"
+      ],
+      "strikePrice": 1701,
+      "discount": 40,
+      "minPrice": 816,
+      "features": [
+        "High quality Headphones",
+        "Premium SonicWave design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 215,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-6267"
+      }
+    },
+    {
+      "name": "PixelPro Durable Smartwatches 433",
+      "category": "electronics",
+      "description": "Experience the best with PixelPro Durable Smartwatches 433. Designed for performance and style, this smartwatches features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "PixelPro",
+      "price": 40446,
+      "discountPrice": 40446,
+      "images": [
+        "https://images.unsplash.com/photo-1531297461136-82af022f0b79?w=800&q=80",
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80"
+      ],
+      "ratings": 5,
+      "stock": 98,
+      "tags": [
+        "Smartwatches",
+        "PixelPro",
+        "Durable",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red"
+      ],
+      "strikePrice": 45445,
+      "discount": 11,
+      "minPrice": 32356,
+      "features": [
+        "High quality Smartwatches",
+        "Premium PixelPro design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 409,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2426"
+      }
+    },
+    {
+      "name": "GigaTech Durable Headphones 392",
+      "category": "electronics",
+      "description": "Experience the best with GigaTech Durable Headphones 392. Designed for performance and style, this headphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "GigaTech",
+      "price": 15771,
+      "discountPrice": 15771,
+      "images": [
+        "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800&q=80",
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff70?w=800&q=80",
+        "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=800&q=80"
+      ],
+      "ratings": 4.6,
+      "stock": 20,
+      "tags": [
+        "Headphones",
+        "GigaTech",
+        "Durable",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "White",
+        "Blue"
+      ],
+      "strikePrice": 21028,
+      "discount": 25,
+      "minPrice": 12616,
+      "features": [
+        "High quality Headphones",
+        "Premium GigaTech design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 186,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2800"
+      }
+    },
+    {
+      "name": "SonicWave Stylish Headphones 901",
+      "category": "electronics",
+      "description": "Experience the best with SonicWave Stylish Headphones 901. Designed for performance and style, this headphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SonicWave",
+      "price": 3889,
+      "discountPrice": 3889,
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+        "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=800&q=80"
+      ],
+      "ratings": 3.2,
+      "stock": 40,
+      "tags": [
+        "Headphones",
+        "SonicWave",
+        "Stylish",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "White",
+        "Red",
+        "Grey"
+      ],
+      "strikePrice": 4802,
+      "discount": 19,
+      "minPrice": 3111,
+      "features": [
+        "High quality Headphones",
+        "Premium SonicWave design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 146,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-6153"
+      }
+    },
+    {
+      "name": "PixelPro Lightweight Smartwatches 553",
+      "category": "electronics",
+      "description": "Experience the best with PixelPro Lightweight Smartwatches 553. Designed for performance and style, this smartwatches features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "PixelPro",
+      "price": 13445,
+      "discountPrice": 13445,
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=80",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80"
+      ],
+      "ratings": 4.7,
+      "stock": 91,
+      "tags": [
+        "Smartwatches",
+        "PixelPro",
+        "Lightweight",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue",
+        "White",
+        "Grey",
+        "Black"
+      ],
+      "strikePrice": 18170,
+      "discount": 26,
+      "minPrice": 10756,
+      "features": [
+        "High quality Smartwatches",
+        "Premium PixelPro design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 74,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-7060"
+      }
+    },
+    {
+      "name": "PixelPro Premium Cameras 934",
+      "category": "electronics",
+      "description": "Experience the best with PixelPro Premium Cameras 934. Designed for performance and style, this cameras features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "PixelPro",
+      "price": 18722,
+      "discountPrice": 18722,
+      "images": [
+        "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=800&q=80",
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=80",
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff70?w=800&q=80"
+      ],
+      "ratings": 4.3,
+      "stock": 85,
+      "tags": [
+        "Cameras",
+        "PixelPro",
+        "Premium",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue"
+      ],
+      "strikePrice": 20132,
+      "discount": 7,
+      "minPrice": 14977,
+      "features": [
+        "High quality Cameras",
+        "Premium PixelPro design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 440,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-5972"
+      }
+    },
+    {
+      "name": "PixelPro Wireless Smartwatches 177",
+      "category": "electronics",
+      "description": "Experience the best with PixelPro Wireless Smartwatches 177. Designed for performance and style, this smartwatches features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "PixelPro",
+      "price": 16330,
+      "discountPrice": 16330,
+      "images": [
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+        "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=800&q=80"
+      ],
+      "ratings": 4.1,
+      "stock": 21,
+      "tags": [
+        "Smartwatches",
+        "PixelPro",
+        "Wireless",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Blue",
+        "White",
+        "Red"
+      ],
+      "strikePrice": 25922,
+      "discount": 37,
+      "minPrice": 13064,
+      "features": [
+        "High quality Smartwatches",
+        "Premium PixelPro design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 303,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2409"
+      }
+    },
+    {
+      "name": "TechBolt Ultra Smartphones 468",
+      "category": "electronics",
+      "description": "Experience the best with TechBolt Ultra Smartphones 468. Designed for performance and style, this smartphones features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "TechBolt",
+      "price": 14809,
+      "discountPrice": 14809,
+      "images": [
+        "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&q=80",
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=80",
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff70?w=800&q=80"
+      ],
+      "ratings": 4.6,
+      "stock": 58,
+      "tags": [
+        "Smartphones",
+        "TechBolt",
+        "Ultra",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red"
+      ],
+      "strikePrice": 22784,
+      "discount": 35,
+      "minPrice": 11847,
+      "features": [
+        "High quality Smartphones",
+        "Premium TechBolt design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 122,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2468"
+      }
+    },
+    {
+      "name": "ElectroMax Ultra Cameras 946",
+      "category": "electronics",
+      "description": "Experience the best with ElectroMax Ultra Cameras 946. Designed for performance and style, this cameras features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "ElectroMax",
+      "price": 28376,
+      "discountPrice": 28376,
+      "images": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80",
+        "https://images.unsplash.com/photo-1572569028738-411a1971d6c9?w=800&q=80",
+        "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800&q=80"
+      ],
+      "ratings": 4.7,
+      "stock": 74,
+      "tags": [
+        "Cameras",
+        "ElectroMax",
+        "Ultra",
+        "Trending",
+        "Best Seller",
+        "Electronics"
+      ],
+      "sizes": [],
+      "colors": [
+        "Grey",
+        "Blue",
+        "Red",
+        "Green"
+      ],
+      "strikePrice": 30512,
+      "discount": 7,
+      "minPrice": 22700,
+      "features": [
+        "High quality Cameras",
+        "Premium ElectroMax design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 470,
+      "specs": {
+        "Battery": "Long lasting",
+        "Connectivity": "Wireless/Wired",
+        "Warranty": "1 Year",
+        "Model": "Model-2328"
+      }
+    },
+    {
+      "name": "UrbanFit Modern Women Dresses 501",
+      "category": "fashion",
+      "description": "Experience the best with UrbanFit Modern Women Dresses 501. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "UrbanFit",
+      "price": 5457,
+      "discountPrice": 5457,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+        "https://images.unsplash.com/photo-1551028919-ac76c9085918?w=800&q=80",
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80"
+      ],
+      "ratings": 3.3,
+      "stock": 23,
+      "tags": [
+        "Women Dresses",
+        "UrbanFit",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Red"
+      ],
+      "strikePrice": 5868,
+      "discount": 7,
+      "minPrice": 4365,
+      "features": [
+        "High quality Women Dresses",
+        "Premium UrbanFit design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 27
+    },
+    {
+      "name": "StrideX Modern Women Dresses 844",
+      "category": "fashion",
+      "description": "Experience the best with StrideX Modern Women Dresses 844. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "StrideX",
+      "price": 11570,
+      "discountPrice": 11570,
+      "images": [
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80"
+      ],
+      "ratings": 4.6,
+      "stock": 11,
+      "tags": [
+        "Women Dresses",
+        "StrideX",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey"
+      ],
+      "strikePrice": 17270,
+      "discount": 33,
+      "minPrice": 9256,
+      "features": [
+        "High quality Women Dresses",
+        "Premium StrideX design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 358
+    },
+    {
+      "name": "TrekMaster Cozy T-Shirts 959",
+      "category": "fashion",
+      "description": "Experience the best with TrekMaster Cozy T-Shirts 959. Designed for performance and style, this t-shirts features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "TrekMaster",
+      "price": 13997,
+      "discountPrice": 13997,
+      "images": [
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+      ],
+      "ratings": 4.6,
+      "stock": 66,
+      "tags": [
+        "T-Shirts",
+        "TrekMaster",
+        "Cozy",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Blue"
+      ],
+      "strikePrice": 19175,
+      "discount": 27,
+      "minPrice": 11197,
+      "features": [
+        "High quality T-Shirts",
+        "Premium TrekMaster design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 270
+    },
+    {
+      "name": "UrbanFit Cozy Jackets 439",
+      "category": "fashion",
+      "description": "Experience the best with UrbanFit Cozy Jackets 439. Designed for performance and style, this jackets features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "UrbanFit",
+      "price": 22961,
+      "discountPrice": 22961,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80"
+      ],
+      "ratings": 3.9,
+      "stock": 14,
+      "tags": [
+        "Jackets",
+        "UrbanFit",
+        "Cozy",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "strikePrice": 36447,
+      "discount": 37,
+      "minPrice": 18368,
+      "features": [
+        "High quality Jackets",
+        "Premium UrbanFit design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 335
+    },
+    {
+      "name": "TrekMaster Elite Women Dresses 532",
+      "category": "fashion",
+      "description": "Experience the best with TrekMaster Elite Women Dresses 532. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "TrekMaster",
+      "price": 1891,
+      "discountPrice": 1891,
+      "images": [
+        "https://images.unsplash.com/photo-1542272617-08f086302542?w=800&q=80",
+        "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80",
+        "https://images.unsplash.com/photo-1551028919-ac76c9085918?w=800&q=80"
+      ],
+      "ratings": 4.1,
+      "stock": 30,
+      "tags": [
+        "Women Dresses",
+        "TrekMaster",
+        "Elite",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Black"
+      ],
+      "strikePrice": 2782,
+      "discount": 32,
+      "minPrice": 1512,
+      "features": [
+        "High quality Women Dresses",
+        "Premium TrekMaster design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 191
+    },
+    {
+      "name": "UrbanFit Classic Jeans 955",
+      "category": "fashion",
+      "description": "Experience the best with UrbanFit Classic Jeans 955. Designed for performance and style, this jeans features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "UrbanFit",
+      "price": 2594,
+      "discountPrice": 2594,
+      "images": [
+        "https://images.unsplash.com/photo-1551028919-ac76c9085918?w=800&q=80",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80"
+      ],
+      "ratings": 4.4,
+      "stock": 94,
+      "tags": [
+        "Jeans",
+        "UrbanFit",
+        "Classic",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black"
+      ],
+      "strikePrice": 2915,
+      "discount": 11,
+      "minPrice": 2075,
+      "features": [
+        "High quality Jeans",
+        "Premium UrbanFit design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 15
+    },
+    {
+      "name": "SoleMate Classic Jackets 330",
+      "category": "fashion",
+      "description": "Experience the best with SoleMate Classic Jackets 330. Designed for performance and style, this jackets features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SoleMate",
+      "price": 43183,
+      "discountPrice": 43183,
+      "images": [
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80"
+      ],
+      "ratings": 3.9,
+      "stock": 54,
+      "tags": [
+        "Jackets",
+        "SoleMate",
+        "Classic",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Red"
+      ],
+      "strikePrice": 46939,
+      "discount": 8,
+      "minPrice": 34546,
+      "features": [
+        "High quality Jackets",
+        "Premium SoleMate design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 346
+    },
+    {
+      "name": "DenimCo Max Jeans 810",
+      "category": "fashion",
+      "description": "Experience the best with DenimCo Max Jeans 810. Designed for performance and style, this jeans features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DenimCo",
+      "price": 26314,
+      "discountPrice": 26314,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80"
+      ],
+      "ratings": 3.2,
+      "stock": 39,
+      "tags": [
+        "Jeans",
+        "DenimCo",
+        "Max",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Green",
+        "Blue",
+        "Grey"
+      ],
+      "strikePrice": 35086,
+      "discount": 25,
+      "minPrice": 21051,
+      "features": [
+        "High quality Jeans",
+        "Premium DenimCo design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 37
+    },
+    {
+      "name": "SoleMate Modern Women Dresses 803",
+      "category": "fashion",
+      "description": "Experience the best with SoleMate Modern Women Dresses 803. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SoleMate",
+      "price": 10490,
+      "discountPrice": 10490,
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+        "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80",
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80"
+      ],
+      "ratings": 4.6,
+      "stock": 33,
+      "tags": [
+        "Women Dresses",
+        "SoleMate",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Blue",
+        "Grey",
+        "White"
+      ],
+      "strikePrice": 13279,
+      "discount": 21,
+      "minPrice": 8392,
+      "features": [
+        "High quality Women Dresses",
+        "Premium SoleMate design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 478
+    },
+    {
+      "name": "UrbanFit Stylish Jackets 887",
+      "category": "fashion",
+      "description": "Experience the best with UrbanFit Stylish Jackets 887. Designed for performance and style, this jackets features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "UrbanFit",
+      "price": 18606,
+      "discountPrice": 18606,
+      "images": [
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80",
+        "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80",
+        "https://images.unsplash.com/photo-1542272617-08f086302542?w=800&q=80"
+      ],
+      "ratings": 3,
+      "stock": 12,
+      "tags": [
+        "Jackets",
+        "UrbanFit",
+        "Stylish",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Green"
+      ],
+      "strikePrice": 28625,
+      "discount": 35,
+      "minPrice": 14884,
+      "features": [
+        "High quality Jackets",
+        "Premium UrbanFit design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 421
+    },
+    {
+      "name": "DenimCo Modern Women Dresses 281",
+      "category": "fashion",
+      "description": "Experience the best with DenimCo Modern Women Dresses 281. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DenimCo",
+      "price": 5433,
+      "discountPrice": 5433,
+      "images": [
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+        "https://images.unsplash.com/photo-1551028919-ac76c9085918?w=800&q=80"
+      ],
+      "ratings": 3,
+      "stock": 58,
+      "tags": [
+        "Women Dresses",
+        "DenimCo",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Grey",
+        "Green",
+        "Red"
+      ],
+      "strikePrice": 8490,
+      "discount": 36,
+      "minPrice": 4346,
+      "features": [
+        "High quality Women Dresses",
+        "Premium DenimCo design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 242
+    },
+    {
+      "name": "SoleMate Cozy Women Dresses 861",
+      "category": "fashion",
+      "description": "Experience the best with SoleMate Cozy Women Dresses 861. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SoleMate",
+      "price": 30949,
+      "discountPrice": 30949,
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80"
+      ],
+      "ratings": 4,
+      "stock": 95,
+      "tags": [
+        "Women Dresses",
+        "SoleMate",
+        "Cozy",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Black",
+        "Blue"
+      ],
+      "strikePrice": 41266,
+      "discount": 25,
+      "minPrice": 24759,
+      "features": [
+        "High quality Women Dresses",
+        "Premium SoleMate design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 261
+    },
+    {
+      "name": "DenimCo Sleek T-Shirts 646",
+      "category": "fashion",
+      "description": "Experience the best with DenimCo Sleek T-Shirts 646. Designed for performance and style, this t-shirts features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DenimCo",
+      "price": 23547,
+      "discountPrice": 23547,
+      "images": [
+        "https://images.unsplash.com/photo-1529139574466-a302d2d3f524?w=800&q=80",
+        "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80",
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80"
+      ],
+      "ratings": 3.5,
+      "stock": 47,
+      "tags": [
+        "T-Shirts",
+        "DenimCo",
+        "Sleek",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black"
+      ],
+      "strikePrice": 39245,
+      "discount": 40,
+      "minPrice": 18837,
+      "features": [
+        "High quality T-Shirts",
+        "Premium DenimCo design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 453
+    },
+    {
+      "name": "Velocity Elegant T-Shirts 773",
+      "category": "fashion",
+      "description": "Experience the best with Velocity Elegant T-Shirts 773. Designed for performance and style, this t-shirts features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "Velocity",
+      "price": 29669,
+      "discountPrice": 29669,
+      "images": [
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80"
+      ],
+      "ratings": 3.2,
+      "stock": 49,
+      "tags": [
+        "T-Shirts",
+        "Velocity",
+        "Elegant",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue"
+      ],
+      "strikePrice": 45646,
+      "discount": 35,
+      "minPrice": 23735,
+      "features": [
+        "High quality T-Shirts",
+        "Premium Velocity design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 227
+    },
+    {
+      "name": "Velocity Pro Jackets 592",
+      "category": "fashion",
+      "description": "Experience the best with Velocity Pro Jackets 592. Designed for performance and style, this jackets features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "Velocity",
+      "price": 9428,
+      "discountPrice": 9428,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+        "https://images.unsplash.com/photo-1542272617-08f086302542?w=800&q=80"
+      ],
+      "ratings": 3.6,
+      "stock": 55,
+      "tags": [
+        "Jackets",
+        "Velocity",
+        "Pro",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "strikePrice": 11785,
+      "discount": 20,
+      "minPrice": 7542,
+      "features": [
+        "High quality Jackets",
+        "Premium Velocity design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 461
+    },
+    {
+      "name": "VogueStyle Modern Women Dresses 832",
+      "category": "fashion",
+      "description": "Experience the best with VogueStyle Modern Women Dresses 832. Designed for performance and style, this women dresses features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "VogueStyle",
+      "price": 20624,
+      "discountPrice": 20624,
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+        "https://images.unsplash.com/photo-1551028919-ac76c9085918?w=800&q=80"
+      ],
+      "ratings": 4.9,
+      "stock": 88,
+      "tags": [
+        "Women Dresses",
+        "VogueStyle",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Grey"
+      ],
+      "strikePrice": 21941,
+      "discount": 6,
+      "minPrice": 16499,
+      "features": [
+        "High quality Women Dresses",
+        "Premium VogueStyle design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 218
+    },
+    {
+      "name": "DenimCo Wireless Men Shoes 501",
+      "category": "fashion",
+      "description": "Experience the best with DenimCo Wireless Men Shoes 501. Designed for performance and style, this men shoes features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DenimCo",
+      "price": 20580,
+      "discountPrice": 20580,
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80"
+      ],
+      "ratings": 3.1,
+      "stock": 72,
+      "tags": [
+        "Men Shoes",
+        "DenimCo",
+        "Wireless",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue"
+      ],
+      "strikePrice": 31183,
+      "discount": 34,
+      "minPrice": 16464,
+      "features": [
+        "High quality Men Shoes",
+        "Premium DenimCo design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 122
+    },
+    {
+      "name": "StrideX Sleek Jackets 315",
+      "category": "fashion",
+      "description": "Experience the best with StrideX Sleek Jackets 315. Designed for performance and style, this jackets features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "StrideX",
+      "price": 2274,
+      "discountPrice": 2274,
+      "images": [
+        "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80",
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80"
+      ],
+      "ratings": 3.8,
+      "stock": 49,
+      "tags": [
+        "Jackets",
+        "StrideX",
+        "Sleek",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Red",
+        "Blue"
+      ],
+      "strikePrice": 2556,
+      "discount": 11,
+      "minPrice": 1819,
+      "features": [
+        "High quality Jackets",
+        "Premium StrideX design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 295
+    },
+    {
+      "name": "TrekMaster Max Jackets 449",
+      "category": "fashion",
+      "description": "Experience the best with TrekMaster Max Jackets 449. Designed for performance and style, this jackets features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "TrekMaster",
+      "price": 24998,
+      "discountPrice": 24998,
+      "images": [
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+        "https://images.unsplash.com/photo-1542272617-08f086302542?w=800&q=80"
+      ],
+      "ratings": 4.5,
+      "stock": 55,
+      "tags": [
+        "Jackets",
+        "TrekMaster",
+        "Max",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "strikePrice": 37876,
+      "discount": 34,
+      "minPrice": 19998,
+      "features": [
+        "High quality Jackets",
+        "Premium TrekMaster design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 306
+    },
+    {
+      "name": "SoleMate Pro Men Shoes 791",
+      "category": "fashion",
+      "description": "Experience the best with SoleMate Pro Men Shoes 791. Designed for performance and style, this men shoes features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "SoleMate",
+      "price": 36588,
+      "discountPrice": 36588,
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+        "https://images.unsplash.com/photo-1551028919-ac76c9085918?w=800&q=80"
+      ],
+      "ratings": 3.8,
+      "stock": 90,
+      "tags": [
+        "Men Shoes",
+        "SoleMate",
+        "Pro",
+        "Trending",
+        "Best Seller",
+        "Fashion"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black"
+      ],
+      "strikePrice": 44083,
+      "discount": 17,
+      "minPrice": 29270,
+      "features": [
+        "High quality Men Shoes",
+        "Premium SoleMate design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 105
+    },
+    {
+      "name": "DecorDreams Sleek Bedding 528",
+      "category": "home-living",
+      "description": "Experience the best with DecorDreams Sleek Bedding 528. Designed for performance and style, this bedding features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DecorDreams",
+      "price": 3165,
+      "discountPrice": 3165,
+      "images": [
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+        "https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=800&q=80"
+      ],
+      "ratings": 4.8,
+      "stock": 21,
+      "tags": [
+        "Bedding",
+        "DecorDreams",
+        "Sleek",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "strikePrice": 5189,
+      "discount": 39,
+      "minPrice": 2532,
+      "features": [
+        "High quality Bedding",
+        "Premium DecorDreams design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 63
+    },
+    {
+      "name": "ComfortLiving Wireless Bedding 562",
+      "category": "home-living",
+      "description": "Experience the best with ComfortLiving Wireless Bedding 562. Designed for performance and style, this bedding features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "ComfortLiving",
+      "price": 14322,
+      "discountPrice": 14322,
+      "images": [
+        "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800&q=80",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80",
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80"
+      ],
+      "ratings": 4,
+      "stock": 16,
+      "tags": [
+        "Bedding",
+        "ComfortLiving",
+        "Wireless",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Green",
+        "Red",
+        "White"
+      ],
+      "strikePrice": 20172,
+      "discount": 29,
+      "minPrice": 11457,
+      "features": [
+        "High quality Bedding",
+        "Premium ComfortLiving design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 416
+    },
+    {
+      "name": "LuxeHome Cozy Furniture 940",
+      "category": "home-living",
+      "description": "Experience the best with LuxeHome Cozy Furniture 940. Designed for performance and style, this furniture features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "LuxeHome",
+      "price": 16427,
+      "discountPrice": 16427,
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80"
+      ],
+      "ratings": 3.8,
+      "stock": 25,
+      "tags": [
+        "Furniture",
+        "LuxeHome",
+        "Cozy",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue",
+        "Grey",
+        "Green"
+      ],
+      "strikePrice": 21615,
+      "discount": 24,
+      "minPrice": 13141,
+      "features": [
+        "High quality Furniture",
+        "Premium LuxeHome design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 309
+    },
+    {
+      "name": "CozyNest Classic Decor 699",
+      "category": "home-living",
+      "description": "Experience the best with CozyNest Classic Decor 699. Designed for performance and style, this decor features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "CozyNest",
+      "price": 27869,
+      "discountPrice": 27869,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80"
+      ],
+      "ratings": 3.2,
+      "stock": 13,
+      "tags": [
+        "Decor",
+        "CozyNest",
+        "Classic",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Grey",
+        "White"
+      ],
+      "strikePrice": 45687,
+      "discount": 39,
+      "minPrice": 22295,
+      "features": [
+        "High quality Decor",
+        "Premium CozyNest design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 44
+    },
+    {
+      "name": "LuxeHome Elegant Bedding 567",
+      "category": "home-living",
+      "description": "Experience the best with LuxeHome Elegant Bedding 567. Designed for performance and style, this bedding features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "LuxeHome",
+      "price": 13703,
+      "discountPrice": 13703,
+      "images": [
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80"
+      ],
+      "ratings": 4.5,
+      "stock": 77,
+      "tags": [
+        "Bedding",
+        "LuxeHome",
+        "Elegant",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "White",
+        "Blue"
+      ],
+      "strikePrice": 17569,
+      "discount": 22,
+      "minPrice": 10962,
+      "features": [
+        "High quality Bedding",
+        "Premium LuxeHome design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 324
+    },
+    {
+      "name": "CozyNest Smart Decor 468",
+      "category": "home-living",
+      "description": "Experience the best with CozyNest Smart Decor 468. Designed for performance and style, this decor features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "CozyNest",
+      "price": 35045,
+      "discountPrice": 35045,
+      "images": [
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80"
+      ],
+      "ratings": 5,
+      "stock": 87,
+      "tags": [
+        "Decor",
+        "CozyNest",
+        "Smart",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black"
+      ],
+      "strikePrice": 40751,
+      "discount": 14,
+      "minPrice": 28036,
+      "features": [
+        "High quality Decor",
+        "Premium CozyNest design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 279
+    },
+    {
+      "name": "LuxeHome Max Kitchenware 977",
+      "category": "home-living",
+      "description": "Experience the best with LuxeHome Max Kitchenware 977. Designed for performance and style, this kitchenware features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "LuxeHome",
+      "price": 2170,
+      "discountPrice": 2170,
+      "images": [
+        "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800&q=80",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80"
+      ],
+      "ratings": 4,
+      "stock": 48,
+      "tags": [
+        "Kitchenware",
+        "LuxeHome",
+        "Max",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Red"
+      ],
+      "strikePrice": 2385,
+      "discount": 9,
+      "minPrice": 1736,
+      "features": [
+        "High quality Kitchenware",
+        "Premium LuxeHome design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 370
+    },
+    {
+      "name": "ComfortLiving Sleek Decor 296",
+      "category": "home-living",
+      "description": "Experience the best with ComfortLiving Sleek Decor 296. Designed for performance and style, this decor features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "ComfortLiving",
+      "price": 32614,
+      "discountPrice": 32614,
+      "images": [
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80"
+      ],
+      "ratings": 4.8,
+      "stock": 46,
+      "tags": [
+        "Decor",
+        "ComfortLiving",
+        "Sleek",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Grey"
+      ],
+      "strikePrice": 38370,
+      "discount": 15,
+      "minPrice": 26091,
+      "features": [
+        "High quality Decor",
+        "Premium ComfortLiving design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 436
+    },
+    {
+      "name": "DecorDreams Durable Bedding 608",
+      "category": "home-living",
+      "description": "Experience the best with DecorDreams Durable Bedding 608. Designed for performance and style, this bedding features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DecorDreams",
+      "price": 13680,
+      "discountPrice": 13680,
+      "images": [
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80",
+        "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800&q=80"
+      ],
+      "ratings": 4.3,
+      "stock": 49,
+      "tags": [
+        "Bedding",
+        "DecorDreams",
+        "Durable",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red",
+        "Blue",
+        "Grey",
+        "White"
+      ],
+      "strikePrice": 18487,
+      "discount": 26,
+      "minPrice": 10944,
+      "features": [
+        "High quality Bedding",
+        "Premium DecorDreams design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 483
+    },
+    {
+      "name": "DecorDreams Modern Furniture 731",
+      "category": "home-living",
+      "description": "Experience the best with DecorDreams Modern Furniture 731. Designed for performance and style, this furniture features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DecorDreams",
+      "price": 12289,
+      "discountPrice": 12289,
+      "images": [
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+        "https://images.unsplash.com/photo-1505693416388-b0346efee539?w=800&q=80"
+      ],
+      "ratings": 3.1,
+      "stock": 96,
+      "tags": [
+        "Furniture",
+        "DecorDreams",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Red"
+      ],
+      "strikePrice": 14630,
+      "discount": 16,
+      "minPrice": 9831,
+      "features": [
+        "High quality Furniture",
+        "Premium DecorDreams design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 491
+    },
+    {
+      "name": "LuxeHome Lightweight Kitchenware 886",
+      "category": "home-living",
+      "description": "Experience the best with LuxeHome Lightweight Kitchenware 886. Designed for performance and style, this kitchenware features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "LuxeHome",
+      "price": 29537,
+      "discountPrice": 29537,
+      "images": [
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&q=80",
+        "https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=800&q=80"
+      ],
+      "ratings": 4.2,
+      "stock": 63,
+      "tags": [
+        "Kitchenware",
+        "LuxeHome",
+        "Lightweight",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue"
+      ],
+      "strikePrice": 42808,
+      "discount": 31,
+      "minPrice": 23629,
+      "features": [
+        "High quality Kitchenware",
+        "Premium LuxeHome design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 70
+    },
+    {
+      "name": "ComfortLiving Stylish Furniture 255",
+      "category": "home-living",
+      "description": "Experience the best with ComfortLiving Stylish Furniture 255. Designed for performance and style, this furniture features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "ComfortLiving",
+      "price": 7061,
+      "discountPrice": 7061,
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&q=80",
+        "https://images.unsplash.com/photo-1505693416388-b0346efee539?w=800&q=80"
+      ],
+      "ratings": 3.2,
+      "stock": 58,
+      "tags": [
+        "Furniture",
+        "ComfortLiving",
+        "Stylish",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Blue",
+        "Grey"
+      ],
+      "strikePrice": 9292,
+      "discount": 24,
+      "minPrice": 5648,
+      "features": [
+        "High quality Furniture",
+        "Premium ComfortLiving design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 18
+    },
+    {
+      "name": "DecorDreams Modern Decor 261",
+      "category": "home-living",
+      "description": "Experience the best with DecorDreams Modern Decor 261. Designed for performance and style, this decor features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DecorDreams",
+      "price": 3395,
+      "discountPrice": 3395,
+      "images": [
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&q=80",
+        "https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=800&q=80",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80"
+      ],
+      "ratings": 4.7,
+      "stock": 40,
+      "tags": [
+        "Decor",
+        "DecorDreams",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Grey",
+        "Green",
+        "White"
+      ],
+      "strikePrice": 5144,
+      "discount": 34,
+      "minPrice": 2716,
+      "features": [
+        "High quality Decor",
+        "Premium DecorDreams design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 59
+    },
+    {
+      "name": "LuxeHome Wireless Lighting 188",
+      "category": "home-living",
+      "description": "Experience the best with LuxeHome Wireless Lighting 188. Designed for performance and style, this lighting features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "LuxeHome",
+      "price": 33619,
+      "discountPrice": 33619,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=800&q=80",
+        "https://images.unsplash.com/photo-1505693416388-b0346efee539?w=800&q=80"
+      ],
+      "ratings": 3.4,
+      "stock": 35,
+      "tags": [
+        "Lighting",
+        "LuxeHome",
+        "Wireless",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Grey",
+        "Black"
+      ],
+      "strikePrice": 38643,
+      "discount": 13,
+      "minPrice": 26895,
+      "features": [
+        "High quality Lighting",
+        "Premium LuxeHome design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 69
+    },
+    {
+      "name": "ComfortLiving Durable Kitchenware 113",
+      "category": "home-living",
+      "description": "Experience the best with ComfortLiving Durable Kitchenware 113. Designed for performance and style, this kitchenware features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "ComfortLiving",
+      "price": 40068,
+      "discountPrice": 40068,
+      "images": [
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80"
+      ],
+      "ratings": 4.4,
+      "stock": 23,
+      "tags": [
+        "Kitchenware",
+        "ComfortLiving",
+        "Durable",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "Red"
+      ],
+      "strikePrice": 49467,
+      "discount": 19,
+      "minPrice": 32054,
+      "features": [
+        "High quality Kitchenware",
+        "Premium ComfortLiving design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 79
+    },
+    {
+      "name": "ComfortLiving Max Decor 799",
+      "category": "home-living",
+      "description": "Experience the best with ComfortLiving Max Decor 799. Designed for performance and style, this decor features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "ComfortLiving",
+      "price": 2988,
+      "discountPrice": 2988,
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80"
+      ],
+      "ratings": 4.5,
+      "stock": 44,
+      "tags": [
+        "Decor",
+        "ComfortLiving",
+        "Max",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue",
+        "Red",
+        "Grey",
+        "White"
+      ],
+      "strikePrice": 4331,
+      "discount": 31,
+      "minPrice": 2390,
+      "features": [
+        "High quality Decor",
+        "Premium ComfortLiving design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 478
+    },
+    {
+      "name": "HomeZen Modern Furniture 236",
+      "category": "home-living",
+      "description": "Experience the best with HomeZen Modern Furniture 236. Designed for performance and style, this furniture features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "HomeZen",
+      "price": 26352,
+      "discountPrice": 26352,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80",
+        "https://images.unsplash.com/photo-1505693416388-b0346efee539?w=800&q=80"
+      ],
+      "ratings": 3.9,
+      "stock": 56,
+      "tags": [
+        "Furniture",
+        "HomeZen",
+        "Modern",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Green"
+      ],
+      "strikePrice": 29610,
+      "discount": 11,
+      "minPrice": 21081,
+      "features": [
+        "High quality Furniture",
+        "Premium HomeZen design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 370
+    },
+    {
+      "name": "HomeZen Max Bedding 380",
+      "category": "home-living",
+      "description": "Experience the best with HomeZen Max Bedding 380. Designed for performance and style, this bedding features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "HomeZen",
+      "price": 43421,
+      "discountPrice": 43421,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80",
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80"
+      ],
+      "ratings": 3.6,
+      "stock": 66,
+      "tags": [
+        "Bedding",
+        "HomeZen",
+        "Max",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Blue",
+        "Grey"
+      ],
+      "strikePrice": 47197,
+      "discount": 8,
+      "minPrice": 34736,
+      "features": [
+        "High quality Bedding",
+        "Premium HomeZen design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 247
+    },
+    {
+      "name": "DecorDreams Cozy Lighting 784",
+      "category": "home-living",
+      "description": "Experience the best with DecorDreams Cozy Lighting 784. Designed for performance and style, this lighting features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DecorDreams",
+      "price": 7128,
+      "discountPrice": 7128,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&q=80"
+      ],
+      "ratings": 3.8,
+      "stock": 82,
+      "tags": [
+        "Lighting",
+        "DecorDreams",
+        "Cozy",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Grey",
+        "Black"
+      ],
+      "strikePrice": 10184,
+      "discount": 30,
+      "minPrice": 5702,
+      "features": [
+        "High quality Lighting",
+        "Premium DecorDreams design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 274
+    },
+    {
+      "name": "DecorDreams Max Furniture 402",
+      "category": "home-living",
+      "description": "Experience the best with DecorDreams Max Furniture 402. Designed for performance and style, this furniture features top-tier specifications and a durable build. Perfect for everyday use.",
+      "brand": "DecorDreams",
+      "price": 16208,
+      "discountPrice": 16208,
+      "images": [
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80",
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&q=80",
+        "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800&q=80"
+      ],
+      "ratings": 4.9,
+      "stock": 54,
+      "tags": [
+        "Furniture",
+        "DecorDreams",
+        "Max",
+        "Trending",
+        "Best Seller",
+        "Home & Living"
+      ],
+      "sizes": [],
+      "colors": [
+        "Black",
+        "White",
+        "Blue",
+        "Grey"
+      ],
+      "strikePrice": 17812,
+      "discount": 9,
+      "minPrice": 12966,
+      "features": [
+        "High quality Furniture",
+        "Premium DecorDreams design",
+        "1 Year Warranty",
+        "Free Shipping"
+      ],
+      "reviews": 162
+    }
+  ]
+}

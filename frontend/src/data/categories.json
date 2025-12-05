@@ -1,0 +1,20 @@
+[
+    {
+        "categoryName": "Electronics",
+        "categoryId": "electronics",
+        "bannerImage": "https://images.unsplash.com/photo-1498049381960-a0d918c757f4?w=1200&q=80",
+        "description": "Cutting-edge gadgets and devices for your digital life."
+    },
+    {
+        "categoryName": "Fashion",
+        "categoryId": "fashion",
+        "bannerImage": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&q=80",
+        "description": "Trendy apparel and accessories to express your unique style."
+    },
+    {
+        "categoryName": "Home & Living",
+        "categoryId": "home-living",
+        "bannerImage": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=1200&q=80",
+        "description": "Elegant furniture and decor to transform your living space."
+    }
+]

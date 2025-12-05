@@ -1,0 +1,222 @@
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:38:20.224Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:38:20.328Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:38:24.923Z"}
+{"level":"info","message":"New client connected: cucqfIkdqI2f3SCzAAAC","timestamp":"2025-11-21T16:40:07.848Z"}
+{"level":"info","message":"Socket cucqfIkdqI2f3SCzAAAC joined room 69209581883ed768d726b2a4","timestamp":"2025-11-21T16:40:07.870Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T16:40:23.090Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T16:40:32.889Z"}
+{"level":"info","message":"Client disconnected: cucqfIkdqI2f3SCzAAAC","timestamp":"2025-11-21T16:40:39.677Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:47:50.239Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:47:50.288Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:48:35.813Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:48:35.858Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:49:04.864Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:49:04.899Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:49:13.334Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:49:13.364Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:49:19.543Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:49:19.571Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:50:00.707Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:50:00.742Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T16:50:45.165Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T16:50:45.273Z"}
+{"level":"info","message":"New negotiation client connected: cC2n5qPMElLXzo-2AAAC","timestamp":"2025-11-21T17:00:19.406Z"}
+{"level":"info","message":"Socket cC2n5qPMElLXzo-2AAAC joined room 69209581883ed768d726b29e","timestamp":"2025-11-21T17:00:19.457Z"}
+{"level":"info","message":"Client disconnected: cC2n5qPMElLXzo-2AAAC","timestamp":"2025-11-21T17:00:21.506Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T17:10:40.133Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T17:10:40.191Z"}
+{"level":"info","message":"New negotiation client connected: 76BYd1R-C3DU6s1LAAAC","timestamp":"2025-11-21T17:13:16.969Z"}
+{"level":"info","message":"Socket 76BYd1R-C3DU6s1LAAAC joined room 69209581883ed768d726b2a5","timestamp":"2025-11-21T17:13:17.282Z"}
+{"level":"info","message":"Client disconnected: 76BYd1R-C3DU6s1LAAAC","timestamp":"2025-11-21T17:13:19.086Z"}
+{"level":"info","message":"New negotiation client connected: Jrjc6I8o8Bjcmr3MAAAF","timestamp":"2025-11-21T17:13:32.515Z"}
+{"level":"info","message":"Socket Jrjc6I8o8Bjcmr3MAAAF joined room 69209581883ed768d726b2a5","timestamp":"2025-11-21T17:13:32.616Z"}
+{"level":"info","message":"Client disconnected: Jrjc6I8o8Bjcmr3MAAAF","timestamp":"2025-11-21T17:13:39.925Z"}
+{"level":"info","message":"New negotiation client connected: QeHy5Lf0khCsb5zyAAAI","timestamp":"2025-11-21T17:13:41.826Z"}
+{"level":"info","message":"Socket QeHy5Lf0khCsb5zyAAAI joined room 69209581883ed768d726b2a5","timestamp":"2025-11-21T17:13:41.942Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:13:58.272Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:11.371Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:25.554Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:41.701Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:50.057Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:52.673Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:54.863Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:14:56.950Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:15:00.585Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:15:03.124Z"}
+{"level":"info","message":"Client disconnected: QeHy5Lf0khCsb5zyAAAI","timestamp":"2025-11-21T17:15:17.322Z"}
+{"level":"info","message":"New negotiation client connected: a9hMO5bLsIvZLtiOAAAL","timestamp":"2025-11-21T17:15:19.597Z"}
+{"level":"info","message":"Socket a9hMO5bLsIvZLtiOAAAL joined room 69209581883ed768d726b2a5","timestamp":"2025-11-21T17:15:19.763Z"}
+{"level":"info","message":"Client disconnected: a9hMO5bLsIvZLtiOAAAL","timestamp":"2025-11-21T17:15:21.519Z"}
+{"level":"error","message":"Error: secretOrPrivateKey must have a value\n    at module.exports [as sign] (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\jsonwebtoken\\sign.js:111:20)\n    at generateToken (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\src\\controllers\\authController.js:6:16)\n    at exports.register (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\src\\controllers\\authController.js:33:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)","timestamp":"2025-11-21T17:16:08.895Z"}
+{"level":"info","message":"New negotiation client connected: SQ4jYDQg0gjjHtrcAAAO","timestamp":"2025-11-21T17:16:52.634Z"}
+{"level":"info","message":"Socket SQ4jYDQg0gjjHtrcAAAO joined room 69209581883ed768d726b2a5","timestamp":"2025-11-21T17:16:52.688Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:17:01.697Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:17:10.044Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:17:16.091Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T17:17:20.251Z"}
+{"level":"info","message":"Client disconnected: SQ4jYDQg0gjjHtrcAAAO","timestamp":"2025-11-21T17:17:23.904Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:40:02.228Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:40:20.992Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:40:21.044Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:43:16.018Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:43:16.069Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:43:24.531Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:43:24.567Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:43:29.586Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:43:29.681Z"}
+{"level":"info","message":"New negotiation client connected: bsa66yzWa-VlWmRTAAAC","timestamp":"2025-11-21T20:44:39.408Z"}
+{"level":"info","message":"Socket bsa66yzWa-VlWmRTAAAC joined room 6920ce227fc46c96dea15007","timestamp":"2025-11-21T20:44:39.559Z"}
+{"level":"info","message":"Client disconnected: bsa66yzWa-VlWmRTAAAC","timestamp":"2025-11-21T20:44:43.324Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:53:49.664Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:53:49.808Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:54:20.607Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:54:31.308Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:54:31.365Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T20:57:45.867Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T20:57:46.049Z"}
+{"level":"info","message":"New negotiation client connected: RqHIR54oDGivu_kIAAAC","timestamp":"2025-11-21T21:00:43.942Z"}
+{"level":"info","message":"Socket RqHIR54oDGivu_kIAAAC joined room 6920d17cee75b77840bd2868","timestamp":"2025-11-21T21:00:44.170Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T21:00:56.108Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T21:01:13.317Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T21:01:29.019Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T21:01:35.238Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T21:01:37.693Z"}
+{"level":"info","message":"Using deterministic negotiation fallback","timestamp":"2025-11-21T21:01:39.517Z"}
+{"level":"info","message":"Client disconnected: RqHIR54oDGivu_kIAAAC","timestamp":"2025-11-21T21:01:43.603Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-21T21:03:54.524Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-21T21:03:54.595Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:01:27.781Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T06:01:42.827Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:01:42.870Z"}
+{"level":"info","message":"New negotiation client connected: bXJh8wiTQfrOKIXBAAAC","timestamp":"2025-11-22T06:02:21.838Z"}
+{"level":"info","message":"Socket bXJh8wiTQfrOKIXBAAAC joined room 692151b8c8ff57f7b3c029b4","timestamp":"2025-11-22T06:02:21.913Z"}
+{"level":"info","message":"AI failed, using deterministic fallback","timestamp":"2025-11-22T06:02:39.256Z"}
+{"level":"info","message":"AI failed, using deterministic fallback","timestamp":"2025-11-22T06:02:55.455Z"}
+{"level":"info","message":"AI failed, using deterministic fallback","timestamp":"2025-11-22T06:03:01.403Z"}
+{"level":"info","message":"AI failed, using deterministic fallback","timestamp":"2025-11-22T06:03:03.459Z"}
+{"level":"info","message":"AI failed, using deterministic fallback","timestamp":"2025-11-22T06:03:05.189Z"}
+{"level":"info","message":"AI failed, using deterministic fallback","timestamp":"2025-11-22T06:03:07.679Z"}
+{"level":"info","message":"Client disconnected: bXJh8wiTQfrOKIXBAAAC","timestamp":"2025-11-22T06:03:10.509Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T06:09:38.603Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:09:38.659Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T06:09:56.769Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:09:56.813Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T06:43:44.180Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:43:44.277Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T06:44:17.836Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:44:17.908Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T06:44:23.578Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T06:44:23.627Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T08:25:43.157Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T08:25:43.604Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T08:33:09.191Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T08:33:09.421Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T08:33:29.441Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T08:33:29.479Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:05:02.952Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:05:03.107Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:05:10.810Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:05:10.835Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:05:18.615Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:05:18.672Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:05:26.972Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:05:27.000Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:11:06.065Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:11:06.110Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:11:32.360Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:11:32.450Z"}
+{"level":"error","message":"CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Product\"\n    at ObjectId.cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schema\\objectid.js:250:11)\n    at SchemaType.applySetters (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schematype.js:1219:12)\n    at SchemaType.castForQuery (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schematype.js:1633:15)\n    at cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\cast.js:389:32)\n    at Query.cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:4927:12)\n    at Query._castConditions (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:2237:10)\n    at model.Query._findOne (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:2533:8)\n    at model.Query.exec (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:4447:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async exports.processNegotiation (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\src\\services\\negotiationService.js:4:21)","timestamp":"2025-11-22T11:16:55.851Z"}
+{"level":"error","message":"CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Product\"\n    at ObjectId.cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schema\\objectid.js:250:11)\n    at SchemaType.applySetters (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schematype.js:1219:12)\n    at SchemaType.castForQuery (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schematype.js:1633:15)\n    at cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\cast.js:389:32)\n    at Query.cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:4927:12)\n    at Query._castConditions (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:2237:10)\n    at model.Query._findOne (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:2533:8)\n    at model.Query.exec (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:4447:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async exports.processNegotiation (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\src\\services\\negotiationService.js:4:21)","timestamp":"2025-11-22T11:17:03.608Z"}
+{"level":"error","message":"CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Product\"\n    at ObjectId.cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schema\\objectid.js:250:11)\n    at SchemaType.applySetters (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schematype.js:1219:12)\n    at SchemaType.castForQuery (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\schematype.js:1633:15)\n    at cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\cast.js:389:32)\n    at Query.cast (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:4927:12)\n    at Query._castConditions (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:2237:10)\n    at model.Query._findOne (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:2533:8)\n    at model.Query.exec (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\node_modules\\mongoose\\lib\\query.js:4447:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async exports.processNegotiation (C:\\Users\\ayush\\OneDrive\\Desktop\\Deal-Mind\\backend\\src\\services\\negotiationService.js:4:21)","timestamp":"2025-11-22T11:20:51.242Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:23:51.307Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:23:51.402Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:24:01.605Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:24:01.638Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:25:41.134Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:25:41.180Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:29:18.456Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:29:18.483Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:29:56.363Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:29:56.399Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:30:06.493Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:30:06.520Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:34:43.751Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:34:43.798Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:34:59.297Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:34:59.320Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:35:12.931Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:35:13.016Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T11:38:38.628Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T11:38:38.656Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:33:41.854Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:34:21.642Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:34:21.705Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:36:53.191Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:36:53.252Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:37:21.759Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:37:21.837Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:37:33.356Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:37:33.455Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:38:42.403Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:38:42.479Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:49:43.788Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:49:43.834Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T16:52:47.105Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T16:52:47.259Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T17:01:38.222Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T17:01:38.289Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T17:01:47.908Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T17:01:48.071Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-22T17:22:25.355Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-22T17:22:25.414Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T16:16:15.550Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T16:17:27.497Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T16:18:56.922Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T16:18:57.110Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T16:20:09.313Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T16:20:09.352Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T16:23:49.739Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T16:23:49.841Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T16:36:50.835Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T16:36:50.885Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T17:02:02.787Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T17:02:02.863Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T17:02:20.895Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T17:02:20.975Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-23T17:38:44.188Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-23T17:38:44.470Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:33:07.224Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:33:37.167Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:33:37.212Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:35:32.161Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:35:32.308Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:36:09.318Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:36:09.359Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:37:11.104Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:37:11.156Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:38:18.949Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:38:19.336Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:38:52.776Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:38:52.850Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:48:44.108Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:48:44.176Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:49:03.320Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:49:03.341Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:49:09.543Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:49:09.602Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T16:49:44.624Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T16:49:44.655Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-24T17:48:18.899Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-24T17:48:19.671Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-12-04T15:29:25.554Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-04T15:29:25.693Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-12-04T15:45:31.389Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-04T15:45:31.449Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-12-04T15:47:44.746Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-04T15:47:44.774Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-12-04T15:51:56.892Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-04T15:51:56.945Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-12-04T15:55:28.410Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-04T15:55:28.465Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-12-04T15:58:23.046Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-04T15:58:23.074Z"}
